@@ -1,0 +1,11 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Run SQL file",
+      "type": "shell",
+      "command": "Get-Content '${file}' | sqlite3 :memory:",
+      "group": { "kind": "build", "isDefault": true }
+    }
+  ]
+}
